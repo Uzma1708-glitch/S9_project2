@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import './Login.css'
 const Login = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
@@ -7,13 +7,14 @@ const Login = () => {
 
   const handleLogin = () => {
     if (password === "admin123") {
-      setMessage(Welcome ,$,{username}, Login, Successful);
+      setMessage(`Welcome ${username}, Login Successful`);
     } else {
       setMessage("Invalid Password. Login Failed");
     }
   };
 
   return (
+    <fieldset>
     <div style={{ textAlign: "center", marginTop: "50px" }}>
       <h2>User Login</h2>
 
@@ -39,6 +40,7 @@ const Login = () => {
 
       <h3>{message}</h3>
     </div>
+    </fieldset>
   );
 };
 

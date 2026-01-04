@@ -1,0 +1,13 @@
+.count{
+   backdrop-filter: blur(12px);
+   width: 250px;
+   height: 90px;
+   margin-left: 80px;
+   padding: 2.5rem;
+   border-radius: 20px;
+   border: 2px solid #232221;
+   margin-top: 20px;
+}
+#head{
+    margin-top: 5px;
+}

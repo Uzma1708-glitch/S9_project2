@@ -40,3 +40,16 @@
 .read-the-docs {
   color: #888;
 }
+body {
+  background-color: rgb(57, 35, 9);
+  background-image: url("/1.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+fieldset{
+  width: 450px;
+  border-radius: 3rem;
+  border: #61dafbaa;
+}
